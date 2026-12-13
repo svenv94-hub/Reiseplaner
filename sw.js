@@ -1,11 +1,11 @@
 /* Travel Planner Pro – Service Worker
  * Bei jeder Auslieferung neuer Dateien VERSION erhöhen, dann erscheint in der App „Neue Version verfügbar“. */
-const VERSION = 'tp-v2';
+const VERSION = 'tp-v3';
 const P = u => new URL(u, self.registration.scope).href;
 const INDEX = P('index.html');
 const SHELL = ['./', 'index.html', 'manifest.webmanifest',
-  'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png',
-  'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png'].map(P);
+  'icon.svg', 'icon-192.png', 'icon-512.png',
+  'icon-maskable-512.png', 'apple-touch-icon.png'].map(P);
 
 self.addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(VERSION);
